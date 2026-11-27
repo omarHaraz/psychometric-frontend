@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Admin Dashboard | Arab Experts Institute</title>
+  <link rel="icon" type="image/webp" href="../assets/img/favicon.webp">
+  
+  <!-- Fonts & Material Symbols -->
+  <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Inter:300,400,500,600,700,900" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0" />
+  
+  <!-- CSS Files -->
+  <link href="../assets/css/nucleo-icons.css" rel="stylesheet" />
+  <link href="../assets/css/nucleo-svg.css" rel="stylesheet" />
+  <link id="pagestyle" href="../assets/css/material-dashboard.css?v=3.2.0" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/dashboard-responsive.css">
+
+  <style>
+    .main-content {
+      margin-left: 17rem;
+      transition: all .3s ease;
+    }
+    @media (max-width: 1200px) {
+      .main-content { margin-left: 0; }
+    }
+  </style>
+</head>
+
+<body class="g-sidenav-show bg-gray-100">
+
+  <!-- Sidebar -->
+  <div id="sidebar"></div>
+
+  <!-- Main Content -->
+  <main class="main-content position-relative max-height-vh-100 h-100 border-radius-lg">
+    <!-- Navbar -->
+    <div id="navbar"></div>
+
+    <!-- Page Content -->
+    <div class="container-fluid py-4">
+      
+      <!-- Welcome Banner -->
+      <div class="row mb-4">
+        <div class="col-12">
+          <div class="card bg-gradient-dark text-white shadow-dark">
+            <div class="card-body p-4 d-flex justify-content-between align-items-center flex-wrap gap-3">
+              <div>
+                <h4 class="text-white font-weight-bold mb-1">Welcome to Arab Experts Institute Admin Portal</h4>
+                <p class="text-white opacity-8 text-sm mb-0">Psychometric Assessment Engine & Administration Suite</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Metrics Grid -->
+      <div class="row g-3 mb-4">
+        <div class="col-xl-3 col-sm-6">
+          <div class="card border-0 shadow-sm">
+            <div class="card-header p-2 ps-3 d-flex justify-content-between align-items-center">
+              <div>
+                <p class="text-xs mb-0 text-capitalize font-weight-bold text-secondary">Item Bank (344 items)</p>
+                <h4 class="mb-0 font-weight-bold text-dark">344</h4>
+              </div>
+              <div class="icon icon-md icon-shape bg-gradient-dark shadow-dark text-center border-radius-lg d-flex align-items-center justify-content-center">
+                <i class="material-symbols-rounded opacity-10 text-white">quiz</i>
+              </div>
+            </div>
+            <hr class="dark horizontal my-0">
+            <div class="card-footer p-2 ps-3">
+              <p class="mb-0 text-xs text-secondary"><a href="item-bank.html" class="text-dark font-weight-bold">Manage Item Bank &rarr;</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xl-3 col-sm-6">
+          <div class="card border-0 shadow-sm">
+            <div class="card-header p-2 ps-3 d-flex justify-content-between align-items-center">
+              <div>
+                <p class="text-xs mb-0 text-capitalize font-weight-bold text-secondary">Candidates</p>
+                <h4 id="statCandidates" class="mb-0 font-weight-bold text-dark">Active</h4>
+              </div>
+              <div class="icon icon-md icon-shape bg-gradient-info shadow-info text-center border-radius-lg d-flex align-items-center justify-content-center">
+                <i class="material-symbols-rounded opacity-10 text-white">people</i>
+              </div>
+            </div>
+            <hr class="dark horizontal my-0">
+            <div class="card-footer p-2 ps-3">
+              <p class="mb-0 text-xs text-secondary"><a href="candidates.html" class="text-dark font-weight-bold">Manage Candidates &rarr;</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xl-3 col-sm-6">
+          <div class="card border-0 shadow-sm">
+            <div class="card-header p-2 ps-3 d-flex justify-content-between align-items-center">
+              <div>
+                <p class="text-xs mb-0 text-capitalize font-weight-bold text-secondary">Administrators</p>
+                <h4 id="statAdmins" class="mb-0 font-weight-bold text-dark">Staff</h4>
+              </div>
+              <div class="icon icon-md icon-shape bg-gradient-success shadow-success text-center border-radius-lg d-flex align-items-center justify-content-center">
+                <i class="material-symbols-rounded opacity-10 text-white">manage_accounts</i>
+              </div>
+            </div>
+            <hr class="dark horizontal my-0">
+            <div class="card-footer p-2 ps-3">
+              <p class="mb-0 text-xs text-secondary"><a href="admins.html" class="text-dark font-weight-bold">Manage Admins &rarr;</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xl-3 col-sm-6">
+          <div class="card border-0 shadow-sm">
+            <div class="card-header p-2 ps-3 d-flex justify-content-between align-items-center">
+              <div>
+                <p class="text-xs mb-0 text-capitalize font-weight-bold text-secondary">Dimensions</p>
+                <h4 class="mb-0 font-weight-bold text-dark">4 Dimensions</h4>
+              </div>
+              <div class="icon icon-md icon-shape bg-gradient-warning shadow-warning text-center border-radius-lg d-flex align-items-center justify-content-center">
+                <i class="material-symbols-rounded opacity-10 text-white">psychology</i>
+              </div>
+            </div>
+            <hr class="dark horizontal my-0">
+            <div class="card-footer p-2 ps-3">
+              <p class="mb-0 text-xs text-secondary"><a href="item-bank.html" class="text-dark font-weight-bold">Explore Batteries &rarr;</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Shortcuts Grid -->
+      <div class="row">
+        <div class="col-12">
+          <div class="card border-0 shadow-sm">
+            <div class="card-header pb-0">
+              <h6 class="font-weight-bold mb-0">Psychometric Battery Quick Operations</h6>
+            </div>
+            <div class="card-body">
+              <div class="row g-3">
+                <div class="col-md-3">
+                  <a href="item-bank.html" class="card card-body border text-center hover-shadow p-3 d-block text-decoration-none">
+                    <i class="material-symbols-rounded fs-1 text-dark mb-2">psychology</i>
+                    <h6 class="font-weight-bold text-dark text-sm mb-1">Personality (PQ10)</h6>
+                    <p class="text-xs text-secondary mb-0">180 Items & 8 Competencies</p>
+                  </a>
+                </div>
+                <div class="col-md-3">
+                  <a href="item-bank.html" class="card card-body border text-center hover-shadow p-3 d-block text-decoration-none">
+                    <i class="material-symbols-rounded fs-1 text-dark mb-2">warning</i>
+                    <h6 class="font-weight-bold text-dark text-sm mb-1">Derailers & Risks</h6>
+                    <p class="text-xs text-secondary mb-0">90 Items & 25 Traits</p>
+                  </a>
+                </div>
+                <div class="col-md-3">
+                  <a href="item-bank.html" class="card card-body border text-center hover-shadow p-3 d-block text-decoration-none">
+                    <i class="material-symbols-rounded fs-1 text-dark mb-2">calculate</i>
+                    <h6 class="font-weight-bold text-dark text-sm mb-1">Cognitive (GCAT)</h6>
+                    <p class="text-xs text-secondary mb-0">44 Items & Matrices</p>
+                  </a>
+                </div>
+                <div class="col-md-3">
+                  <a href="item-bank.html" class="card card-body border text-center hover-shadow p-3 d-block text-decoration-none">
+                    <i class="material-symbols-rounded fs-1 text-dark mb-2">assignment_turned_in</i>
+                    <h6 class="font-weight-bold text-dark text-sm mb-1">Situational Judgment</h6>
+                    <p class="text-xs text-secondary mb-0">30 Scenarios & 5 Domains</p>
+                  </a>
+                </div>
+              </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Core JS Files -->
+  <script src="../assets/js/core/popper.min.js"></script>
+  <script src="../assets/js/core/bootstrap.min.js"></script>
+  <script src="../assets/js/loadComponents.js"></script>
+  <script src="../assets/js/admin-ui.js"></script>
+
+  <script type="module">
+    import { API_BASE } from "../../shared/config/api-config.js";
+
+    function getAuthHeaders() {
+      const userStr = localStorage.getItem('user');
+      const u = userStr ? JSON.parse(userStr) : null;
+      return u?.token ? { 'Authorization': 'Bearer ' + u.token, 'Content-Type': 'application/json' } : {};
+    }
+
+    async function loadDashboardStats() {
+      const headers = getAuthHeaders();
+      if (!headers.Authorization) return;
+
+      // Load Candidates count
+      try {
+        const res = await fetch(`${API_BASE}/api/candidate/management`, { headers });
+        if (res.ok) {
+          const candidates = await res.json();
+          const el = document.getElementById('statCandidates');
+          if (el && Array.isArray(candidates)) {
+            el.textContent = candidates.length;
+          }
+        }
+      } catch (err) {
+        console.debug('Could not load candidates count:', err);
+      }
+
+      // Load Admins count (if authorized)
+      try {
+        const res = await fetch(`${API_BASE}/api/admin/management`, { headers });
+        if (res.ok) {
+          const admins = await res.json();
+          const el = document.getElementById('statAdmins');
+          if (el && Array.isArray(admins)) {
+            el.textContent = admins.length;
+          }
+        }
+      } catch (err) {
+        console.debug('Could not load admins count:', err);
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', loadDashboardStats);
+    } else {
+      loadDashboardStats();
+    }
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "psychometric-frontend",
+  "version": "1.0.0",
+  "description": "Psychometric Assessment Platform - Frontend Client",
+  "scripts": {
+    "start": "npx serve -l 3000 .",
+    "dev": "npx serve -l 3000 ."
+  },
+  "keywords": [
+    "psychometric",
+    "assessment",
+    "frontend"
+  ],
+  "author": "Arab Experts Institute",
+  "license": "UNLICENSED"
+}

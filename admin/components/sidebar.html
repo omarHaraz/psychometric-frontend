@@ -1,0 +1,101 @@
+<aside class="sidenav navbar navbar-vertical navbar-expand-xs border-radius-lg fixed-start ms-2 bg-white my-2" id="sidenav-main" style="overflow-x: hidden !important;">
+  <div class="sidenav-header">
+    <i class="fas fa-times p-3 cursor-pointer text-dark opacity-5 position-absolute end-0 top-0 d-none d-xl-none"
+      aria-hidden="true" id="iconSidenav"></i>
+
+    <a class="navbar-brand px-3 py-3 m-0 d-flex align-items-center justify-content-center" href="../pages/dashboard.html" style="height: auto;">
+      <img src="../assets/img/logo.png"
+        class="navbar-brand-img"
+        style="max-height: 46px; width: auto; max-width: 100%; object-fit: contain;"
+        alt="Arab Experts Institute">
+    </a>
+  </div>
+
+  <hr class="horizontal dark mt-0 mb-2">
+
+  <div class="collapse navbar-collapse w-auto" id="sidenav-collapse-main" style="max-height: calc(100vh - 200px); overflow-y: auto; overflow-x: hidden !important;">
+    <ul class="navbar-nav px-2">
+
+      <!-- Standalone Top Item: Dashboard -->
+      <li class="nav-item mb-2">
+        <a class="nav-link text-dark" href="../pages/dashboard.html">
+          <i class="material-symbols-rounded opacity-5">dashboard</i>
+          <span class="nav-link-text ms-2 font-weight-bold text-sm">Dashboard</span>
+        </a>
+      </li>
+
+      <!-- Parent Category: ADMINISTRATION -->
+      <li class="nav-item mt-3 mb-1">
+        <h6 class="ps-3 ms-1 text-uppercase text-xxs font-weight-bolder opacity-7 text-secondary tracking-wider mb-1">
+          ADMINISTRATION
+        </h6>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-dark px-3 py-2" href="../pages/admins.html">
+          <i class="material-symbols-rounded opacity-5 text-sm">manage_accounts</i>
+          <span class="nav-link-text ms-2 text-sm">Administrators</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-dark px-3 py-2" href="../pages/candidates.html">
+          <i class="material-symbols-rounded opacity-5 text-sm">people</i>
+          <span class="nav-link-text ms-2 text-sm">Candidates</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-dark px-3 py-2 d-flex align-items-center justify-content-between" 
+           data-bs-toggle="collapse" href="#nafisSubmenu" role="button" aria-expanded="false" aria-controls="nafisSubmenu" id="sidebar-nafis-menu">
+          <div class="d-flex align-items-center">
+            <i class="material-symbols-rounded opacity-5 text-sm">groups</i>
+            <span class="nav-link-text ms-2 text-sm">Nafis Candidates</span>
+          </div>
+          <i class="material-symbols-rounded text-xs transition-transform" id="nafis-arrow" style="font-size: 16px; transition: transform 0.2s ease;">expand_more</i>
+        </a>
+        <div class="collapse ms-3 ps-2 border-start border-2 border-light my-1" id="nafisSubmenu">
+          <ul class="nav flex-column ps-1 mb-1" id="sidebar-nafis-groups">
+            <!-- Dynamic Nafis Groups loaded via API -->
+          </ul>
+          <div class="pt-1 pb-1 ps-1 pe-2">
+            <button class="btn btn-outline-dark btn-xs w-100 mb-0 d-flex align-items-center justify-content-center py-1 text-xxs" id="sidebarAddGroupBtn" type="button">
+              <i class="material-symbols-rounded text-xs me-1">add</i> Add Group
+            </button>
+          </div>
+        </div>
+      </li>
+
+      <!-- Parent Category: ASSESSMENT CONTENT -->
+      <li class="nav-item mt-3 mb-1">
+        <h6 class="ps-3 ms-1 text-uppercase text-xxs font-weight-bolder opacity-7 text-secondary tracking-wider mb-1">
+          ASSESSMENT CONTENT
+        </h6>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-dark px-3 py-2 d-flex align-items-center" href="../pages/item-bank.html?exam=PSYCHOMETRIC" id="sidebar-bank-psychometric" title="Psychometric Bank (السيكومتري)">
+          <i class="material-symbols-rounded opacity-5 text-sm me-2">psychology</i>
+          <span class="nav-link-text d-flex align-items-center flex-wrap" style="font-size: 0.8125rem; line-height: 1.2;">
+            <span class="font-weight-600">Psychometric Bank</span>
+            <span class="text-secondary ms-1" style="font-size: 0.72rem;">(السيكومتري)</span>
+          </span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-dark px-3 py-2 d-flex align-items-center" href="../pages/item-bank.html?exam=EMPLOYMENT" id="sidebar-bank-employment" title="Employment Bank (التوظيف)">
+          <i class="material-symbols-rounded opacity-5 text-sm me-2">work</i>
+          <span class="nav-link-text d-flex align-items-center flex-wrap" style="font-size: 0.8125rem; line-height: 1.2;">
+            <span class="font-weight-600">Employment Bank</span>
+            <span class="text-secondary ms-1" style="font-size: 0.72rem;">(التوظيف)</span>
+          </span>
+        </a>
+      </li>
+
+    </ul>
+  </div>
+
+  <div class="sidenav-footer position-absolute w-100 bottom-0">
+    <div class="mx-3 mb-2">
+      <a class="btn btn-outline-dark w-100" href="../pages/documentation.html">
+        Documentation
+      </a>
+    </div>
+  </div>
+</aside>
